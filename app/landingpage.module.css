@@ -1,0 +1,301 @@
+/* ======== HEADER ======== */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 140px;
+  background: #ffffff;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 22px;
+  font-weight: 700;
+  color: #0066cc;
+}
+
+.buttons {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* ======== BOTÕES ======== */
+.btnOutline {
+  text-decoration: none;
+  padding: 8px 20px;
+  border: 1px solid #0066ff;
+  border-radius: 6px;
+  color: #0066ff;
+  background: transparent;
+  transition: all 0.3s ease;
+}
+
+.btnOutline:hover {
+  background: #0066ff;
+  color: #ffffff;
+}
+
+.btnPrimary {
+  text-decoration: none;
+  padding: 8px 20px;
+  border: none;
+  border-radius: 6px;
+  background: #0066ff;
+  color: #ffffff;
+  transition: all 0.3s ease;
+}
+
+.btnPrimary:hover {
+  background: #004acc;
+}
+
+/* ======== BOTÕES NO DARK MODE (agora roxos) ======== */
+.dark .btnOutline {
+  border-color: #8b5cf6;
+  color: #8b5cf6;
+}
+
+.dark .btnOutline:hover {
+  background: #8b5cf6;
+  color: #ffffff;
+}
+
+.dark .btnPrimary {
+  background: #8b5cf6;
+  color: #ffffff;
+}
+
+.dark .btnPrimary:hover {
+  background: #7c3aed;
+}
+
+/* ======== TOGGLE DARK MODE ======== */
+.toggleSwitch {
+  width: 44px;
+  height: 24px;
+  background-color: #257bfc;
+  border-radius: 20px;
+  position: relative;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.switchCircle {
+  width: 18px;
+  height: 18px;
+  background-color: #fff;
+  border-radius: 50%;
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  transition: left 0.3s ease, background-color 0.3s ease;
+}
+
+.toggleSwitch.active {
+  background-color: #8b5cf6;
+}
+
+.toggleSwitch.active .switchCircle {
+  left: 23px;
+  background-color: #fff;
+}
+
+/* ======== HERO ======== */
+.hero {
+  text-align: center;
+  padding: 100px 20px;
+  background-color: #f9fafb;
+  color: #111;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.hero h1 {
+  font-size: 36px;
+  font-weight: 500;
+  margin-bottom: 16px;
+}
+
+.hero p {
+  font-size: 18px;
+  margin-bottom: 32px;
+}
+
+/* ======== BENEFITS ======== */
+.features {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  padding: 80px 20px;
+  background-color: #ffffff;
+  color: #111;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.featureItem {
+  max-width: 320px;
+  text-align: center;
+  margin: 20px 40px;
+}
+
+.icon {
+  font-size: 48px;
+  margin-bottom: 16px;
+}
+
+.featureItem h2 {
+  font-size: 22px;
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+.featureItem p {
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+/* ======== CTA (Call to Action) ======== */
+.cta {
+  text-align: center;
+  background-color: #f9fafb;
+  color: #111;
+  padding: 100px 20px;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.cta h2 {
+  font-size: 26px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.cta p {
+  font-size: 16px;
+  margin-bottom: 24px;
+  color: #555;
+}
+
+/* ======== FOOTER ======== */
+.footer {
+  text-align: center;
+  background-color: #ffffff;
+  color: #111;
+  padding: 40px 20px;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.copy {
+  font-size: 14px;
+  color: #777;
+}
+
+/* ======== DARK MODE ======== */
+.dark {
+  background-color: #121212;
+  color: #ffffff;
+}
+
+/* Header */
+.dark .header {
+  background-color: #1b1b1b;
+  border-bottom: 1px solid #333;
+}
+
+/* Hero */
+.dark .hero {
+  background-color: #181818;
+  color: #ffffff;
+}
+
+/* Benefits */
+.dark .features {
+  background-color: #1c1c1c;
+  color: #ffffff;
+}
+
+/* CTA */
+.dark .cta {
+  background-color: #181818;
+  color: #ffffff;
+}
+
+.dark .cta p {
+  color: #ccc;
+}
+
+/* Footer */
+.dark .footer {
+  background-color: #1b1b1b;
+  color: #ffffff;
+}
+
+.dark .copy {
+  color: #ccc;
+}
+
+/* ======== TRANSIÇÃO SUAVE ======== */
+body,
+.header,
+.hero,
+.features,
+.cta,
+.footer {
+  transition: background-color 0.4s ease, color 0.4s ease;
+}
+
+/* ======== RESPONSIVIDADE ======== */
+@media (max-width: 767px) {
+  .header {
+    flex-wrap: wrap;
+    justify-content: space-between;
+    padding: 16px;
+  }
+
+  .buttons {
+    margin-top: 10px;
+  }
+
+  .hero h1 {
+    font-size: 26px;
+  }
+
+  .hero p {
+    font-size: 16px;
+  }
+
+  .featureItem {
+    max-width: 100%;
+    margin: 20px 0;
+  }
+
+  .cta h2 {
+    font-size: 22px;
+  }
+
+  .cta p {
+    font-size: 14px;
+  }
+
+  .footer {
+    padding: 32px 12px;
+  }
+
+  .copy {
+    font-size: 13px;
+  }
+}
+
+.darkModeBtn {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  font-size: 20px;
+  transition: transform 0.3s ease;
+}
+
+.darkModeBtn:hover {
+  transform: rotate(20deg);
+}
